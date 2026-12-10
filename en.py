@@ -11,8 +11,8 @@ T = {
     'Артём Мазурин — ИИ-реклама, автоматизации и продукты': 'Artem Mazurin — AI ads, automation and products',
     'ИИ-реклама, автоматизации маркетинга и контента, свои продукты, блогеры под ключ.': 'AI ads, marketing and content automation, my own products, end-to-end creator partnerships.',
     'Делаю рекламу, автоматизации и&nbsp;продукты с&nbsp;<span>ИИ</span>': 'I build ads, automations and&nbsp;products with&nbsp;<span>AI</span>',
-    'Артём Мазурин. Был креативным продюсером и вёл команду: от идеи и брифа до готового ролика. Сам генерирую героев и сцены, анимирую, озвучиваю и монтирую. Строю ИИ-инструменты для маркетинга, контента и поддержки, запускаю свои продукты. Блогеры — под ключ, от первого сообщения до опубликованного рилса.':
-        'Artem Mazurin. I worked as a creative producer and led the team from idea and brief to the finished video. I generate characters and scenes, animate, voice and edit myself. I build AI tools for marketing, content and support, and launch my own products. Creator partnerships end to end, from the first message to the published reel.',
+    'Артём Мазурин. Был креативным продюсером и вёл команду: от идеи и брифа до готового ролика. Сам генерирую героев и сцены, анимирую, озвучиваю и монтирую. Строю ИИ-инструменты для маркетинга, SEO, контента и поддержки, запускаю свои продукты. Блогеры — под ключ, от первого сообщения до опубликованного рилса.':
+        'Artem Mazurin. I worked as a creative producer and led the team from idea and brief to the finished video. I generate characters and scenes, animate, voice and edit myself. I build AI tools for marketing, SEO, content and support, and launch my own products. Creator partnerships end to end, from the first message to the published reel.',
     'ИИ-роликов, включая локализации': 'AI videos, including localized versions',
     'от $0,7': 'from $0.7',
     'генерация одного ролика': 'to generate one video',
@@ -115,8 +115,8 @@ T = {
     # автоматизации
     '>Автоматизации<': '>Automation<', 'Автоматизации': 'Automation',
     'автоматизаций и ИИ-инструментов': 'automations and AI tools',
-    'Инструменты, которые я сделал для маркетинга, контента и поддержки. Каждый заменил ручную работу, которую раньше делали люди. От идеи до продакшена делаю сам: интервью с командой, код, запуск и поддержка.':
-        'Tools I built for marketing, content and support. Each one replaced manual work people used to do. I take them from idea to production myself: team interviews, code, launch and maintenance.',
+    'Инструменты, которые я сделал для маркетинга, SEO, контента и поддержки. Каждый заменил ручную работу, которую раньше делали люди. От идеи до продакшена делаю сам: интервью с командой, код, запуск и поддержка.':
+        'Tools I built for marketing, SEO, content and support. Each one replaced manual work people used to do. I take them from idea to production myself: team interviews, code, launch and maintenance.',
     'Загрузка рекламы в Meta': 'Meta ad uploader',
     'Медиабайер выбирает ролик в Google Drive и группу объявлений, инструмент сам создаёт объявление на паузе: копирует тексты и настройки шаблона, перекодирует неподходящее видео. Раньше это было «скачать, залить в Ads Manager, перепечатать тексты».':
         'A media buyer picks a video in Google Drive and an ad set; the tool creates a paused ad on its own, copying the template’s copy and settings and transcoding incompatible video. It replaced “download, upload to Ads Manager, retype the copy”.',
@@ -144,7 +144,10 @@ T = {
     'Плагины Figma для локализации': 'Figma localization plugins',
     'Перевод баннеров и скриншотов App Store на 40+ языков прямо в Figma, с подгонкой длины текста под макет.':
         'Translates banners and App Store screenshots into 40+ languages right inside Figma, fitting text length to the layout.',
-    'SEO-статьи на конвейере': 'SEO article pipeline',
+    'SEO на автопилоте: 80 страниц за 3 недели': 'SEO on autopilot: 80 pages in 3 weeks',
+    'Веду SEO сайтов приложений с 23 ноября. Ключи подбираются автоматически: темы из каталога курсов, частотность, очередь. Статья делается одной командой: факты из первоисточников, черновик, проверка агентом-редактором, обложка, вёрстка, pull request. Дальше Search Console и скрипт, который меряет путь «показ → клик → переход в стор». Без шаблонного спама: в каждой статье живые примеры из приложения.':
+        'I’ve run SEO for the app websites since November 23. Keywords are picked automatically: topics from the course catalog, search volume, a queue. An article takes one command: facts from primary sources, draft, review by an editor agent, cover, layout, pull request. Then Search Console and a script that measures the path “impression → click → store visit”. No templated spam: every article has real examples from the app.',
+    'Search Console API': 'Search Console API', '80 страниц на 7 языках': '80 pages in 7 languages',
     'Одна команда: тема из очереди, факты из первоисточников, черновик, проверка отдельным агентом-редактором, вёрстка, pull request. Без шаблонного спама: в каждой статье примеры из приложения.':
         'One command: topic from the queue, facts from primary sources, draft, review by a separate editor agent, layout, pull request. No templated spam: every article has real examples from the app.',
     'агенты': 'agents', 'с ноября 2026': 'since November 2026',
