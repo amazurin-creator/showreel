@@ -9,10 +9,10 @@ T = {
     'Портфолио': 'Portfolio',
     'обновлено в декабре 2026': 'updated December 2026',
     'Артём Мазурин — ИИ-реклама, автоматизации и продукты': 'Artem Mazurin — AI ads, automation and products',
-    'ИИ-реклама, автоматизации маркетинга и контента, свои продукты, блогеры под ключ.': 'AI ads, marketing and content automation, my own products, end-to-end creator partnerships.',
+    'ИИ-реклама, автоматизации маркетинга, SEO и поддержки, блогеры под ключ.': 'AI ads, automation for marketing, SEO and support, end-to-end creator partnerships.',
     'Делаю рекламу, автоматизации и&nbsp;продукты с&nbsp;<span>ИИ</span>': 'I build ads, automations and&nbsp;products with&nbsp;<span>AI</span>',
-    'Артём Мазурин. Был креативным продюсером и вёл команду: от идеи и брифа до готового ролика. Сам генерирую героев и сцены, анимирую, озвучиваю и монтирую. Строю ИИ-инструменты для маркетинга, SEO, контента и поддержки, запускаю свои продукты. Блогеры — под ключ, от первого сообщения до опубликованного рилса.':
-        'Artem Mazurin. I worked as a creative producer and led the team from idea and brief to the finished video. I generate characters and scenes, animate, voice and edit myself. I build AI tools for marketing, SEO, content and support, and launch my own products. Creator partnerships end to end, from the first message to the published reel.',
+    'Артём Мазурин. Был креативным продюсером и вёл команду: от идеи и брифа до готового ролика. Сам генерирую героев и сцены, анимирую, озвучиваю и монтирую. Строю ИИ-инструменты для маркетинга, SEO, контента и поддержки. Блогеры — под ключ, от первого сообщения до опубликованного рилса.':
+        'Artem Mazurin. I worked as a creative producer and led the team from idea and brief to the finished video. I generate characters and scenes, animate, voice and edit myself. I build AI tools for marketing, SEO, content and support. Creator partnerships end to end, from the first message to the published reel.',
     'ИИ-роликов, включая локализации': 'AI videos, including localized versions',
     'от $0,7': 'from $0.7',
     'генерация одного ролика': 'to generate one video',
@@ -115,8 +115,8 @@ T = {
     # автоматизации
     '>Автоматизации<': '>Automation<', 'Автоматизации': 'Automation',
     'SEO-страниц на 7 языках за 3 недели': 'SEO pages in 7 languages in 3 weeks',
-    'Главное из того, что я построил с ИИ: SEO, производство креативов, поддержка, контент и свой продукт. От идеи до продакшена делаю сам: интервью с командой, код, запуск и поддержка.':
-        'The biggest things I’ve built with AI: SEO, creative production, support, content and my own product. I take them from idea to production myself: team interviews, code, launch and maintenance.',
+    'Главное из того, что я построил с ИИ: SEO, производство креативов, поддержка и контент. От идеи до продакшена делаю сам: интервью с командой, код, запуск и поддержка.':
+        'The biggest things I’ve built with AI: SEO, creative production, support and content. I take them from idea to production myself: team interviews, code, launch and maintenance.',
     'Загрузка рекламы в Meta': 'Meta ad uploader',
     'Медиабайер выбирает ролик в Google Drive и группу объявлений, инструмент сам создаёт объявление на паузе: копирует тексты и настройки шаблона, перекодирует неподходящее видео. Раньше это было «скачать, залить в Ads Manager, перепечатать тексты».':
         'A media buyer picks a video in Google Drive and an ad set; the tool creates a paused ad on its own, copying the template’s copy and settings and transcoding incompatible video. It replaced “download, upload to Ads Manager, retype the copy”.',
@@ -129,7 +129,9 @@ T = {
     'Пользователи жалуются на ошибки в карточках. ИИ группирует жалобы, предлагает правку с обоснованием, человек одобряет, правка уходит в базу и переозвучивается. Около 1 400 карточек по 3 800 жалобам за ≈ $40, ни одной вредной правки.':
         'Users report mistakes in learning cards. AI groups the reports, proposes a fix with reasoning, a human approves it, and the fix goes into the database with fresh audio. About 1,400 cards from 3,800 reports for ≈ $40, with zero harmful edits.',
     'три приложения обработаны': 'done for three apps',
-    'ИИгорь: агент поддержки': 'AI support agent',
+    'ИИгорь: ИИ-поддержка приложений по подписке': 'AI support for subscription apps',
+    'Вертикаль — EdTech: три приложения профессионального английского и немецкого по подписке, пользователи по всему миру. Боль: письма шли в три ящика на разных языках, а чтобы ответить про оплату или доступ, оператор вручную искал человека в четырёх системах: аккаунт, подписки App Store и Google Play, Stripe, Paddle. Теперь ИИгорь каждый час забирает новые письма, сам находит пользователя везде, ставит диагноз и пишет ответ на языке клиента с переводом на русский. Простые случаи вроде отмены подписки и возврата закрывает сам, остальное оператор проверяет в панели и отправляет одной кнопкой.':
+        'Vertical: EdTech, three subscription apps for professional English and German with users worldwide. The pain: emails landed in three inboxes in many languages, and to answer a billing or access question the operator had to look the user up by hand in four systems: the account, App Store and Google Play subscriptions, Stripe, Paddle. Now the agent pulls new emails every hour, finds the user everywhere on its own, diagnoses the issue and drafts a reply in the customer’s language with a Russian translation. Simple cases like a cancellation or a refund it closes itself; the rest the operator reviews in a panel and sends with one click.',
     'Читает обращения в поддержку, собирает данные пользователя из всех систем (аккаунт, оплаты, подписка) и готовит ответ по базе знаний. Оператор проверяет и отправляет.':
         'Reads support requests, pulls the user’s data from every system (account, payments, subscription) and drafts a reply from the knowledge base. An operator checks it and sends.',
     'в работе у поддержки': 'used by the support team',
@@ -159,10 +161,6 @@ T = {
     'GitHub Actions следят за выходом новых версий в App Store, ИИ пишет понятный changelog из коммитов и отправляет в Telegram.':
         'GitHub Actions watch for new App Store versions; AI writes a readable changelog from the commits and posts it to Telegram.',
     'работает по расписанию': 'runs on a schedule',
-    'Kerdo: своя ИИ-студия рекламы': 'Kerdo: my own AI ad studio',
-    'Генерация рекламных видео и картинок на Veo, Kling, Runway, Seedance через один шлюз: все форматы площадок, кредиты, оплата, API для разработчиков.':
-        'Generates ad videos and images on Veo, Kling, Runway and Seedance through one gateway: every platform format, credits, payments, a developer API.',
-    'свой продукт, готовлю запуск': 'my own product, launch in progress',
     # персонажи
     'Генерация персонажей': 'Character generation',
     'Главное в ИИ-видео — чтобы герой оставался одним человеком во всех кадрах. Сначала лист персонажа, потом от него каждая сцена.':
