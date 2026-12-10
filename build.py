@@ -189,7 +189,7 @@ doc = f'''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name=
 <p class="kicker">Портфолио · обновлено в декабре 2026</p>
 <h1>Делаю рекламу, автоматизации и&nbsp;продукты с&nbsp;<span>ИИ</span></h1>
 <p class="lead">Артём Мазурин. Был креативным продюсером и вёл команду: от идеи и брифа до готового ролика. Сам генерирую героев и сцены, анимирую, озвучиваю и монтирую. Строю ИИ-инструменты для маркетинга, SEO, контента и поддержки. Блогеры — под ключ, от первого сообщения до опубликованного рилса.</p>
-<div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="mailto:Artemeyone@icloud.com">Artemeyone@icloud.com</a></div>
+<div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost mail" href="mailto:Artemeyone@icloud.com" data-done="Почта скопирована ✓">Artemeyone@icloud.com</a></div>
 </div>
 <div class="reel">{reel}</div>
 <ul class="stats"><li><b>40+</b>ИИ-роликов, включая локализации</li><li><b>2,3%</b>CTR моих креативов в Meta, рынок около 1%</li><li><b>{mln}&nbsp;млн</b>просмотров у рилсов блогеров</li><li><b>от $0,5</b>генерация одного ролика</li><li><b>80</b>SEO-страниц на 7 языках за 3 недели</li></ul>
@@ -228,7 +228,7 @@ doc = f'''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name=
 
 </main>
 <footer class="wrap"><h2>Есть задача?</h2><p class="sub">Напишите, обсудим: реклама с ИИ, автоматизация, продукт или запуск блогеров.</p>
-<div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="mailto:Artemeyone@icloud.com">Artemeyone@icloud.com</a></div>
+<div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost mail" href="mailto:Artemeyone@icloud.com" data-done="Почта скопирована ✓">Artemeyone@icloud.com</a></div>
 <p class="copy">Артём Мазурин · 2026</p></footer>
 <a class="fab" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Написать</a>
 <dialog id="player"><button class="close" aria-label="Закрыть">✕</button><video controls playsinline></video></dialog>
@@ -237,6 +237,7 @@ const d=document.getElementById('player'),v=d.querySelector('video');
 document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',()=>{{v.src=b.dataset.src;d.showModal();v.play().catch(()=>{{}});}}));
 const shut=()=>{{v.pause();v.removeAttribute('src');v.load();d.close();}};
 d.querySelector('.close').onclick=shut;d.addEventListener('click',e=>{{if(e.target===d)shut();}});d.addEventListener('cancel',e=>{{e.preventDefault();shut();}});
+document.querySelectorAll('.mail').forEach(a=>a.addEventListener('click',()=>{{const t=a.textContent;const ok=()=>{{a.textContent=a.dataset.done;setTimeout(()=>{{a.textContent=t;}},2500);}};if(navigator.clipboard){{navigator.clipboard.writeText('Artemeyone@icloud.com').then(ok,()=>{{}});}}}}));
 </script></body></html>'''
 open('index.html', 'w').write(doc)
 from en import to_en

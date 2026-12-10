@@ -9,7 +9,7 @@
 <p class="kicker">Portfolio · updated December 2026</p>
 <h1>I build ads, automations and&nbsp;products with&nbsp;<span>AI</span></h1>
 <p class="lead">Artem Mazurin. I worked as a creative producer and led the team from idea and brief to the finished video. I generate characters and scenes, animate, voice and edit myself. I build AI tools for marketing, SEO, content and support. Creator partnerships end to end, from the first message to the published reel.</p>
-<div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Message me on Telegram</a><a class="btn ghost" href="mailto:Artemeyone@icloud.com">Artemeyone@icloud.com</a></div>
+<div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Message me on Telegram</a><a class="btn ghost mail" href="mailto:Artemeyone@icloud.com" data-done="Email copied ✓">Artemeyone@icloud.com</a></div>
 </div>
 <div class="reel"><button class="play tile" data-src="v/gang.mp4" aria-label="Watch: The Fridge Gang"><video src="v/p/gang.mp4" poster="v/p/gang.jpg" muted autoplay loop playsinline preload="auto"></video><span class="pbtn">▶</span></button><button class="play tile" data-src="v/lag-stewardess.mp4" aria-label="Watch: Flight attendant"><video src="v/p/lag-stewardess.mp4" poster="v/p/lag-stewardess.jpg" muted autoplay loop playsinline preload="auto"></video><span class="pbtn">▶</span></button><button class="play tile" data-src="v/knees.mp4" aria-label="Watch: Knees"><video src="v/p/knees.mp4" poster="v/p/knees.jpg" muted autoplay loop playsinline preload="auto"></video><span class="pbtn">▶</span></button></div>
 <ul class="stats"><li><b>40+</b>AI videos, including localized versions</li><li><b>2.3%</b>CTR on my Meta creatives, market is about 1%</li><li><b>1.2M</b>views on creator reels</li><li><b>from $0.5</b>to generate one video</li><li><b>80</b>SEO pages in 7 languages in 3 weeks</li></ul>
@@ -48,7 +48,7 @@
 
 </main>
 <footer class="wrap"><h2>Have a project?</h2><p class="sub">Get in touch: AI ads, automation, a product or a creator campaign.</p>
-<div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Message me on Telegram</a><a class="btn ghost" href="mailto:Artemeyone@icloud.com">Artemeyone@icloud.com</a></div>
+<div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Message me on Telegram</a><a class="btn ghost mail" href="mailto:Artemeyone@icloud.com" data-done="Email copied ✓">Artemeyone@icloud.com</a></div>
 <p class="copy">Artem Mazurin · 2026</p></footer>
 <a class="fab" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Message me</a>
 <dialog id="player"><button class="close" aria-label="Close">✕</button><video controls playsinline></video></dialog>
@@ -57,4 +57,5 @@ const d=document.getElementById('player'),v=d.querySelector('video');
 document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',()=>{v.src=b.dataset.src;d.showModal();v.play().catch(()=>{});}));
 const shut=()=>{v.pause();v.removeAttribute('src');v.load();d.close();};
 d.querySelector('.close').onclick=shut;d.addEventListener('click',e=>{if(e.target===d)shut();});d.addEventListener('cancel',e=>{e.preventDefault();shut();});
+document.querySelectorAll('.mail').forEach(a=>a.addEventListener('click',()=>{const t=a.textContent;const ok=()=>{a.textContent=a.dataset.done;setTimeout(()=>{a.textContent=t;},2500);};if(navigator.clipboard){navigator.clipboard.writeText('Artemeyone@icloud.com').then(ok,()=>{});}}));
 </script></body></html>
