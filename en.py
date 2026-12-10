@@ -7,8 +7,8 @@ T = {
     'lang="ru"': 'lang="en"',
     '<a class="lang" href="en.html">EN</a>': '<a class="lang" href="./">RU</a>',
     'Портфолио': 'Portfolio',
-    'Креативный продюсер': 'Creative producer',
-    'Артём Мазурин — креативный продюсер: ИИ-реклама, автоматизации, продукты': 'Artem Mazurin — creative producer: AI ads, automation, products',
+    'обновлено в декабре 2026': 'updated December 2026',
+    'Артём Мазурин — ИИ-реклама, автоматизации и продукты': 'Artem Mazurin — AI ads, automation and products',
     'ИИ-реклама, автоматизации маркетинга и контента, свои продукты, блогеры под ключ.': 'AI ads, marketing and content automation, my own products, end-to-end creator partnerships.',
     'Делаю рекламу, автоматизации и&nbsp;продукты с&nbsp;<span>ИИ</span>': 'I build ads, automations and&nbsp;products with&nbsp;<span>AI</span>',
     'Артём Мазурин. Был креативным продюсером и вёл команду: от идеи и брифа до готового ролика. Сам генерирую героев и сцены, анимирую, озвучиваю и монтирую. Строю ИИ-инструменты для маркетинга, контента и поддержки, запускаю свои продукты. Блогеры — под ключ, от первого сообщения до опубликованного рилса.':
@@ -26,7 +26,7 @@ T = {
     '&nbsp;млн</b>просмотров': 'M</b>views',
     'Банда холодильника': 'The Fridge Gang', 'Колени': 'Knees',
     'Есть задача?': 'Have a project?',
-    'Напишите, обсудим: ролики, статика, персонажи или запуск блогеров.': 'Get in touch: videos, statics, characters or a creator campaign.',
+    'Напишите, обсудим: реклама с ИИ, автоматизация, продукт или запуск блогеров.': 'Get in touch: AI ads, automation, a product or a creator campaign.',
     '>Написать<': '>Message me<',
     # результаты
     'Что лучше всего отработало в рекламе': 'What performed best in paid ads',
@@ -57,17 +57,17 @@ T = {
     'Реклама — ноябрь 2026, Meta Ads Manager, абсолютные цифры не раскрываю. Блогеры — просмотры на 10 декабря 2026.':
         'Ads: November 2026, Meta Ads Manager; absolute numbers are confidential. Creators: views as of December 10, 2026.',
     # AWIO
-    'AWIO · реклама для LAG': 'AWIO · ads for LAG',
+    'Архив 2025 · AWIO, реклама для LAG': 'Archive 2025 · AWIO, ads for LAG', 'AWIO, 2025': 'AWIO, 2025',
     '2025, работал дизайнером креативов. Цифр по этим кампаниям у меня нет, поэтому здесь только сами ролики. Реклама приложения по профессиональному английскому: каждая профессия — свой персонаж и своя боль. Каждый ролик локализован на испанский, португальский и турецкий, часть — на японский.':
         '2025, as a creative designer. I don’t have the numbers for these campaigns, so only the videos are here. Ads for an app teaching English for professionals: each profession gets its own character and its own pain point. Every video is localized into Spanish, Portuguese and Turkish, some into Japanese.',
-    'AWIO · бортпроводница': 'AWIO · flight attendant',
+    'Бортпроводница': 'Flight attendant',
     'Реклама приложения по авиационному английскому. Персонаж, сцена и голос сгенерированы.': 'Ad for an aviation English app. Character, scene and voice are all generated.',
     'ИИ-видео · голос · локализация': 'AI video · voice · localization',
-    'AWIO · пилот': 'AWIO · pilot',
+    'Пилот': 'Pilot',
     'Кабина, техническая документация, крупные планы. Версии на ES, PT, TR.': 'Cockpit, technical documentation, close-ups. ES, PT, TR versions.',
-    'AWIO · IT-специалист': 'AWIO · IT specialist',
+    'IT-специалист': 'IT specialist',
     'Офис, коллега через плечо, хук про технический английский.': 'Office, a colleague over the shoulder, a hook about technical English.',
-    'AWIO · моряк': 'AWIO · seafarer',
+    'Моряк': 'Seafarer',
     '«Он знает, что делать, но не может сказать». Индустриальная сцена, эмоция крупным планом.': '“He knows what to do but can’t say it.” Industrial scene, emotion in close-up.',
     'Авиатехник': 'Aircraft mechanic', 'Ангар, турбина, сигнальный жилет.': 'Hangar, turbine, hi-vis vest.',
     'Учитель': 'Teacher', 'Класс, доска с формулами.': 'Classroom, a board full of formulas.',
@@ -82,15 +82,15 @@ T = {
     'Efaga · реклама счётчика калорий': 'Efaga · ads for a calorie tracker',
     'Платная реклама для Meta Ads и органика для Instagram. Полный цикл: сценарий, генерация кадров, анимация, голос, синхрон губ, монтаж. Под каждым роликом — сколько стоила генерация.':
         'Paid ads for Meta and organic for Instagram. The full cycle: script, frame generation, animation, voice, lip-sync, editing. Each video shows what its generation cost.',
-    'Efaga · «Банда холодильника»': 'Efaga · “The Fridge Gang”',
+    '«Банда холодильника»': '“The Fridge Gang”',
     'Мультфильм на 52 секунды: еда в холодильнике плетёт заговор против приложения. Четыре говорящих персонажа, свои голоса, живые экраны приложения.':
         'A 52-second cartoon: the food in the fridge plots against the app. Four talking characters, each with its own voice, real app screens.',
-    'Efaga · «Колени» для 45+': 'Efaga · “Knees” for 45+',
+    '«Колени» для 45+': '“Knees” for 45+',
     'Pixar-драма: врач, дочь с тростью, свадьба. Героиня меняется без подписи «до/после» — по правилам Meta.':
         'A Pixar-style drama: the doctor, a daughter with a cane, a wedding. The heroine changes without a before/after caption, per Meta’s rules.',
-    'Efaga · Эфи и пицца': 'Efaga · Efi and the pizza',
+    'Эфи и пицца': 'Efi and the pizza',
     'Персонаж говорит в камеру с синхроном губ, дальше настоящее приложение в телефоне.': 'The character talks to camera with lip-sync, then the real app on a phone.',
-    'Efaga · скетч в фитнес-кафе': 'Efaga · fitness café sketch',
+    'Скетч в фитнес-кафе': 'Fitness café sketch',
     'Диалог двух персонажей, одни лица во всех сценах, POV-скан витрины.': 'A dialogue between two characters, consistent faces across scenes, a POV scan of the counter.',
     'Хук с ИИ-героиней у кирпичной стены на теле рабочего ролика.': 'A hook with an AI heroine at a brick wall, on the body of a proven ad.',
     '«#1 mistake» от лица Эфи': '“#1 mistake” told by Efi',
@@ -118,7 +118,7 @@ T = {
     'Инструменты, которые я сделал для маркетинга, контента и поддержки. Каждый заменил ручную работу, которую раньше делали люди. От идеи до продакшена делаю сам: интервью с командой, код, запуск и поддержка.':
         'Tools I built for marketing, content and support. Each one replaced manual work people used to do. I take them from idea to production myself: team interviews, code, launch and maintenance.',
     'Загрузка рекламы в Meta': 'Meta ad uploader',
-    'Байер выбирает ролик в Google Drive и группу объявлений, инструмент сам создаёт объявление на паузе: копирует тексты и настройки шаблона, перекодирует неподходящее видео. Раньше это было «скачать, залить в Ads Manager, перепечатать тексты».':
+    'Медиабайер выбирает ролик в Google Drive и группу объявлений, инструмент сам создаёт объявление на паузе: копирует тексты и настройки шаблона, перекодирует неподходящее видео. Раньше это было «скачать, залить в Ads Manager, перепечатать тексты».':
         'A media buyer picks a video in Google Drive and an ad set; the tool creates a paused ad on its own, copying the template’s copy and settings and transcoding incompatible video. It replaced “download, upload to Ads Manager, retype the copy”.',
     'каждый день у команды закупки': 'used daily by the UA team',
     'Мастерская: конвейер ИИ-блогеров': 'Atelier: an AI-creator pipeline',
@@ -186,7 +186,7 @@ T = {
     'опубликованных рилсов': 'published reels', 'языков': 'languages', 'бюджет': 'budget',
     '&nbsp;тыс.</b>просмотров': 'K</b>views',
     'Ещё интеграции': 'More integrations',
-    'Рилс блогера': 'Creator reel', 'просмотров': 'views', 'за 1000': 'per 1,000',
+    'Рилс блогера': 'Creator reel', 'просмотров': 'views', 'за 1000 просмотров': 'per 1,000 views', 'за 1000': 'per 1,000',
     'авиация': 'aviation', 'медицина': 'medicine', 'штурман балкера': 'bulk carrier navigator', 'кардиология': 'cardiology',
     'бортпроводница': 'flight attendant', 'пилот': 'pilot', 'медсестра': 'nurse', 'студентка-медик': 'medical student', 'операционная': 'OR nurse',
     # общее
