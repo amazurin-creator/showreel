@@ -1,4 +1,4 @@
-"""Собирает index.html. Запуск: python3 build.py"""
+"""Собирает index.html и en.html (перевод — en.py). Запуск: python3 build.py"""
 import html
 
 e = html.escape
@@ -168,7 +168,7 @@ doc = f'''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name=
 <h1>Делаю рекламу<br>с&nbsp;<span>ИИ</span>: ролики, персонажи, статику</h1>
 <p class="lead">Артём Мазурин. Сценарий, генерация героев и сцен, анимация, голос, монтаж. И блогеры под ключ: от первого сообщения до опубликованного рилса.</p>
 <ul class="stats"><li><b>40+</b>ИИ-роликов, включая локализации</li><li><b>от $0,7</b>генерация одного ролика</li><li><b>{fmt(round(VIEWS / 1000))}&nbsp;тыс.</b>просмотров у рилсов блогеров</li><li><b>€{str(round(CPM,1)).replace('.',',')}</b>за 1000 просмотров у блогеров</li></ul>
-<nav><a href="#best">Результаты</a><a href="#lag">AWIO</a><a href="#efaga">Efaga</a><a href="#chars">Персонажи</a><a href="#static">Статика</a><a href="#influence">Блогеры</a></nav>
+<nav><a href="#best">Результаты</a><a href="#lag">AWIO</a><a href="#efaga">Efaga</a><a href="#chars">Персонажи</a><a href="#static">Статика</a><a href="#influence">Блогеры</a><a class="lang" href="en.html">EN</a></nav>
 </div></header>
 <main class="wrap">
 <section id="best"><h2>Что лучше всего отработало в рекламе</h2><p class="sub">Креативы с лучшими цифрами в Meta Ads: Facebook и Instagram, iOS, США, Канада и Великобритания, оптимизация на установки.</p>
@@ -208,4 +208,6 @@ const shut=()=>{{v.pause();v.removeAttribute('src');v.load();d.close();}};
 d.querySelector('.close').onclick=shut;d.addEventListener('click',e=>{{if(e.target===d)shut();}});d.addEventListener('cancel',e=>{{e.preventDefault();shut();}});
 </script></body></html>'''
 open('index.html', 'w').write(doc)
+from en import to_en
+open('en.html', 'w').write(to_en(doc))
 print(f'views {VIEWS} spend {SPEND} cpm {CPM:.2f}')
