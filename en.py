@@ -6,12 +6,13 @@ T = {
     # шапка
     'lang="ru"': 'lang="en"',
     '<a class="lang" href="en.html">EN</a>': '<a class="lang" href="./">RU</a>',
-    'Артём Мазурин — ИИ-видео и креативы': 'Artem Mazurin — AI video and ad creatives',
-    'ИИ-ролики, генерация персонажей, статика и инфлюенс-маркетинг под ключ.': 'AI ad videos, character generation, static ads and end-to-end influencer marketing.',
     'Портфолио': 'Portfolio',
-    'Делаю рекламу<br>с&nbsp;<span>ИИ</span>: ролики, персонажей, статику': 'I make ads<br>with&nbsp;<span>AI</span>: videos, characters, statics',
-    'Артём Мазурин. Сценарий, генерация героев и сцен, анимация, голос, монтаж.': 'Artem Mazurin. Script, characters and scenes, animation, voice, editing.',
-    'И блогеры под ключ: от первого сообщения до опубликованного рилса.': 'Plus creator partnerships end to end: from the first message to the published reel.',
+    'Креативный продюсер': 'Creative producer',
+    'Артём Мазурин — креативный продюсер: ИИ-реклама, автоматизации, продукты': 'Artem Mazurin — creative producer: AI ads, automation, products',
+    'ИИ-реклама, автоматизации маркетинга и контента, свои продукты, блогеры под ключ.': 'AI ads, marketing and content automation, my own products, end-to-end creator partnerships.',
+    'Делаю рекламу, автоматизации и&nbsp;продукты с&nbsp;<span>ИИ</span>': 'I build ads, automations and&nbsp;products with&nbsp;<span>AI</span>',
+    'Артём Мазурин. Был креативным продюсером и вёл команду: от идеи и брифа до готового ролика. Сам генерирую героев и сцены, анимирую, озвучиваю и монтирую. Строю ИИ-инструменты для маркетинга, контента и поддержки, запускаю свои продукты. Блогеры — под ключ, от первого сообщения до опубликованного рилса.':
+        'Artem Mazurin. I worked as a creative producer and led the team from idea and brief to the finished video. I generate characters and scenes, animate, voice and edit myself. I build AI tools for marketing, content and support, and launch my own products. Creator partnerships end to end, from the first message to the published reel.',
     'ИИ-роликов, включая локализации': 'AI videos, including localized versions',
     'от $0,7': 'from $0.7',
     'генерация одного ролика': 'to generate one video',
@@ -113,7 +114,6 @@ T = {
     'Короткая органика.': 'Short organic.', 'Угадайка с отсчётом.': 'A guessing game with a countdown.',
     # автоматизации
     '>Автоматизации<': '>Automation<', 'Автоматизации': 'Automation',
-    'Автоматизирую маркетинг и контент с ИИ.': 'I automate marketing and content with AI.',
     'автоматизаций и ИИ-инструментов': 'automations and AI tools',
     'Инструменты, которые я сделал для маркетинга, контента и поддержки. Каждый заменил ручную работу, которую раньше делали люди. От идеи до продакшена делаю сам: интервью с командой, код, запуск и поддержка.':
         'Tools I built for marketing, content and support. Each one replaced manual work people used to do. I take them from idea to production myself: team interviews, code, launch and maintenance.',

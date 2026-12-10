@@ -146,3 +146,4 @@ footer{padding-bottom:90px}
 .hgrid .stats li{min-width:0}
 @media (max-width:860px){.hgrid .stats{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:520px){.hgrid .stats{grid-template-columns:1fr 1fr}}
+h1{font-size:clamp(30px,5vw,52px)}
