@@ -114,9 +114,9 @@ T = {
     'Короткая органика.': 'Short organic.', 'Угадайка с отсчётом.': 'A guessing game with a countdown.',
     # автоматизации
     '>Автоматизации<': '>Automation<', 'Автоматизации': 'Automation',
-    'автоматизаций и ИИ-инструментов': 'automations and AI tools',
-    'Инструменты, которые я сделал для маркетинга, SEO, контента и поддержки. Каждый заменил ручную работу, которую раньше делали люди. От идеи до продакшена делаю сам: интервью с командой, код, запуск и поддержка.':
-        'Tools I built for marketing, SEO, content and support. Each one replaced manual work people used to do. I take them from idea to production myself: team interviews, code, launch and maintenance.',
+    'SEO-страниц на 7 языках за 3 недели': 'SEO pages in 7 languages in 3 weeks',
+    'Главное из того, что я построил с ИИ: SEO, производство креативов, поддержка, контент и свой продукт. От идеи до продакшена делаю сам: интервью с командой, код, запуск и поддержка.':
+        'The biggest things I’ve built with AI: SEO, creative production, support, content and my own product. I take them from idea to production myself: team interviews, code, launch and maintenance.',
     'Загрузка рекламы в Meta': 'Meta ad uploader',
     'Медиабайер выбирает ролик в Google Drive и группу объявлений, инструмент сам создаёт объявление на паузе: копирует тексты и настройки шаблона, перекодирует неподходящее видео. Раньше это было «скачать, залить в Ads Manager, перепечатать тексты».':
         'A media buyer picks a video in Google Drive and an ad set; the tool creates a paused ad on its own, copying the template’s copy and settings and transcoding incompatible video. It replaced “download, upload to Ads Manager, retype the copy”.',
