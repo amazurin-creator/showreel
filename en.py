@@ -9,7 +9,7 @@ T = {
     'Артём Мазурин — ИИ-видео и креативы': 'Artem Mazurin — AI video and ad creatives',
     'ИИ-ролики, генерация персонажей, статика и инфлюенс-маркетинг под ключ.': 'AI ad videos, character generation, static ads and end-to-end influencer marketing.',
     'Портфолио': 'Portfolio',
-    'Делаю рекламу<br>с&nbsp;<span>ИИ</span>: ролики, персонажи, статику': 'I make ads<br>with&nbsp;<span>AI</span>: videos, characters, statics',
+    'Делаю рекламу<br>с&nbsp;<span>ИИ</span>: ролики, персонажей, статику': 'I make ads<br>with&nbsp;<span>AI</span>: videos, characters, statics',
     'Артём Мазурин. Сценарий, генерация героев и сцен, анимация, голос, монтаж. И блогеры под ключ: от первого сообщения до опубликованного рилса.':
         'Artem Mazurin. Script, characters and scenes, animation, voice, editing. Plus creator partnerships end to end: from the first message to the published reel.',
     'ИИ-роликов, включая локализации': 'AI videos, including localized versions',
@@ -18,6 +18,15 @@ T = {
     '&nbsp;тыс.</b>просмотров у рилсов блогеров': 'K</b>views on creator reels',
     'за 1000 просмотров у блогеров': 'per 1,000 views on creator reels',
     '>Результаты<': '>Results<', '>Персонажи<': '>Characters<', '>Статика<': '>Statics<', '>Блогеры<': '>Creators<',
+    'Написать в Telegram': 'Message me on Telegram',
+    'CTR моих креативов в Meta, рынок около 1%': 'CTR on my Meta creatives, market is about 1%',
+    'от $0,5': 'from $0.5',
+    '&nbsp;млн</b>просмотров у рилсов блогеров': 'M</b>views on creator reels',
+    '&nbsp;млн</b>просмотров': 'M</b>views',
+    'Банда холодильника': 'The Fridge Gang', 'Колени': 'Knees',
+    'Есть задача?': 'Have a project?',
+    'Напишите, обсудим: ролики, статика, персонажи или запуск блогеров.': 'Get in touch: videos, statics, characters or a creator campaign.',
+    '>Написать<': '>Message me<',
     # результаты
     'Что лучше всего отработало в рекламе': 'What performed best in paid ads',
     'Креативы с лучшими цифрами в Meta Ads: Facebook и Instagram, iOS, США, Канада и Великобритания, оптимизация на установки.':
@@ -114,7 +123,7 @@ T = {
     'Раскадровка: одни и те же лица в трёх сценах': 'Storyboard: the same faces across three scenes',
     'Раскадровка для двух аудиторий': 'Storyboard for two audiences',
     'Первая версия персонажа': 'First version of the character',
-    '99 наклеек еды для интерфейса, ≈ $0.1 за штуку': '99 food stickers for the UI, ≈ $0.1 each',
+    '99 наклеек еды для интерфейса, ≈ $0,1 за штуку': '99 food stickers for the UI, ≈ $0.1 each',
     # статика
     'Баннеры для Meta Ads в форматах 4:5 и 9:16. Маскот, иллюстрации еды, реальные экраны приложения. Свёрстаны в коде, поэтому новая версия или язык стоят $0.':
         'Banners for Meta Ads in 4:5 and 9:16. Mascot, food illustrations, real app screens. Built in code, so a new version or language costs $0.',
@@ -143,7 +152,7 @@ def to_en(ru):
         s = s.replace(k, T[k])
     s = s.replace('«', '“').replace('»', '”')
     s = re.sub(r'Ещё (\d+) роликов', r'\1 more videos', s)
-    s = re.sub(r'(\d),(\d)(?!\d)', r'\1.\2', s)           # 2,3% → 2.3%
+    s = re.sub(r'(\d),(\d{1,2})(?!\d)', r'\1.\2', s)           # 2,3% → 2.3%
     s = re.sub(r'(\d)[ \u00a0\u202f](\d{3})(?!\d)', r'\1,\2', s)  # 223 254 → 223,254
     s = re.sub(r'(\d),(\d\d)\dK<', r'\1.\2M<', s)                     # 1,170K → 1.17M
     left = sorted(set(re.findall(r'[А-Яа-яЁё][^<>"]{0,40}', s)))

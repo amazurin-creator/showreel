@@ -20,7 +20,7 @@ TOP = [
     ('gang', 'Efaga · «Банда холодильника»', 'Мультфильм на 52 секунды: еда в холодильнике плетёт заговор против приложения. Четыре говорящих персонажа, свои голоса, живые экраны приложения.', 'Nano Banana · Veo 3.1 · Kling Avatar · ElevenLabs · ≈ $13'),
     ('knees', 'Efaga · «Колени» для 45+', 'Pixar-драма: врач, дочь с тростью, свадьба. Героиня меняется без подписи «до/после» — по правилам Meta.', 'Nano Banana · Kling · lip-sync · ElevenLabs · ≈ $10'),
     ('w-pizza', 'Efaga · Эфи и пицца', 'Персонаж говорит в камеру с синхроном губ, дальше настоящее приложение в телефоне.', 'Nano Banana · Kling · lip-sync · ElevenLabs · ≈ $2'),
-    ('cafe-w', 'Efaga · скетч в фитнес-кафе', 'Диалог двух персонажей, одни лица во всех сценах, POV-скан витрины.', 'Nano Banana · Kling · ElevenLabs · ≈ $3.5'),
+    ('cafe-w', 'Efaga · скетч в фитнес-кафе', 'Диалог двух персонажей, одни лица во всех сценах, POV-скан витрины.', 'Nano Banana · Kling · ElevenLabs · ≈ $3,5'),
     ('lag-pilot', 'AWIO · пилот', 'Кабина, техническая документация, крупные планы. Версии на ES, PT, TR.', 'ИИ-видео · голос · локализация'),
     ('lag-it', 'AWIO · IT-специалист', 'Офис, коллега через плечо, хук про технический английский.', 'ИИ-видео · голос · локализация'),
     ('lag-maritime', 'AWIO · моряк', '«Он знает, что делать, но не может сказать». Индустриальная сцена, эмоция крупным планом.', 'ИИ-видео · голос · локализация'),
@@ -38,15 +38,15 @@ LAG = [
 ]
 
 EFAGA = [
-    ('after30', '«After 30»', 'Хук с ИИ-героиней у кирпичной стены на теле рабочего ролика.', 'Veo 3 · ≈ $0.5'),
+    ('after30', '«After 30»', 'Хук с ИИ-героиней у кирпичной стены на теле рабочего ролика.', 'Veo 3 · ≈ $0,5'),
     ('w-mistake-efi', '«#1 mistake» от лица Эфи', 'Говорящий персонаж и план с датой в приложении.', 'Kling · lip-sync · ≈ $2'),
     ('ny-january', '«Why wait for January?»', 'Новогодняя серия, версии на EN и ES.', 'Kling · lip-sync · ≈ $2'),
-    ('react', 'Реакция на вирусный рилс', 'Героиня с синхроном губ отвечает блогеру. 1,3 тыс. просмотров за сутки на аккаунте с 5 подписчиками.', '≈ $1.5'),
-    ('find-m', '«And now I find this?» — мужская', 'A/B-версия под мужскую аудиторию.', '≈ $0.7'),
-    ('cafe-m', 'Скетч в кафе — мужская', 'Те же сцены с другим героем.', '≈ $3.5'),
-    ('find-w', '«And now I find this?»', 'Шок-хук за 3 секунды, потом три фичи приложения.', '≈ $0.7'),
-    ('review-e05', 'Эфи разбирает рецепт', 'Серия: героиня в окошке смотрит чужой рецепт, приложение его считает.', '≈ $1.7'),
-    ('review-e01', 'Эфи разбирает рецепт — эпизод 1', 'Полный формат с записью экрана.', '≈ $1.7'),
+    ('react', 'Реакция на вирусный рилс', 'Героиня с синхроном губ отвечает блогеру. 1,3 тыс. просмотров за сутки на аккаунте с 5 подписчиками.', '≈ $1,5'),
+    ('find-m', '«And now I find this?» — мужская', 'A/B-версия под мужскую аудиторию.', '≈ $0,7'),
+    ('cafe-m', 'Скетч в кафе — мужская', 'Те же сцены с другим героем.', '≈ $3,5'),
+    ('find-w', '«And now I find this?»', 'Шок-хук за 3 секунды, потом три фичи приложения.', '≈ $0,7'),
+    ('review-e05', 'Эфи разбирает рецепт', 'Серия: героиня в окошке смотрит чужой рецепт, приложение его считает.', '≈ $1,7'),
+    ('review-e01', 'Эфи разбирает рецепт — эпизод 1', 'Полный формат с записью экрана.', '≈ $1,7'),
     ('one-tap', 'Моушн «one tap»', 'Маскоты, анимация в коде, два голоса.', '$0'),
     ('store-preview', 'Превью для App Store', 'Запись экрана в рамке телефона.', '$0'),
     ('whole-day', '«My whole day»', 'Органика на реальной еде.', '$0'),
@@ -56,21 +56,21 @@ EFAGA = [
 ]
 
 CHAR_TOP = [
-    ('c-efi2-sheet', 'Лист персонажа: пять ракурсов одного человека. От него строятся все сцены', 'wide', '≈ $0.9 за весь лист'),
+    ('c-efi2-sheet', 'Лист персонажа: пять ракурсов одного человека. От него строятся все сцены', 'wide', '≈ $0,9 за весь лист'),
 ]
 CHAR_SMALL = [
-    ('c-efi2-face', 'Мастер-кадр лица', '≈ $0.04'),
-    ('c-efi-kitchen', 'Кадр под синхрон губ', '≈ $0.06'),
-    ('c-hero-shock-w', 'Герой хука', '≈ $0.06'),
-    ('c-hero-shock-m', 'Мужская версия', '≈ $0.06'),
-    ('c-mistake-w1', 'Примерочная', '≈ $0.06'),
-    ('c-mistake-m1', 'Зал', '≈ $0.06'),
+    ('c-efi2-face', 'Мастер-кадр лица', '≈ $0,04'),
+    ('c-efi-kitchen', 'Кадр под синхрон губ', '≈ $0,06'),
+    ('c-hero-shock-w', 'Герой хука', '≈ $0,06'),
+    ('c-hero-shock-m', 'Мужская версия', '≈ $0,06'),
+    ('c-mistake-w1', 'Примерочная', '≈ $0,06'),
+    ('c-mistake-m1', 'Зал', '≈ $0,06'),
 ]
 CHAR_MORE = [
     ('c-cafe-storyboard', 'Раскадровка: одни и те же лица в трёх сценах', 'wide', ''),
     ('c-mistake-storyboard', 'Раскадровка для двух аудиторий', 'wide', ''),
     ('c-efi1-sheet', 'Первая версия персонажа', 'wide', ''),
-    ('c-stickers', '99 наклеек еды для интерфейса, ≈ $0.1 за штуку', 'wide', ''),
+    ('c-stickers', '99 наклеек еды для интерфейса, ≈ $0,1 за штуку', 'wide', ''),
 ]
 
 STATIC_TOP = ['s-goal', 's-duel', 's-plate', 's-onetap', 's-ban', 's-guess']
@@ -157,17 +157,28 @@ rest = ''.join(
     f'<li><a href="https://www.instagram.com/p/{c}/" target="_blank" rel="noopener">{fmt(v)}<span>€{p} · {e(l)}</span></a></li>'
     for c, v, p, l in REST)
 
+REEL = [('gang', 'Банда холодильника'), ('lag-stewardess', 'AWIO · бортпроводница'), ('knees', 'Колени')]
+reel = ''.join(
+    f'<button class="play tile" data-src="v/{i}.mp4" aria-label="Смотреть: {e(t)}">'
+    f'<video src="v/p/{i}.mp4" poster="v/p/{i}.jpg" muted autoplay loop playsinline preload="auto"></video><span class="pbtn">▶</span></button>'
+    for i, t in REEL)
+mln = f'{VIEWS / 1e6:.1f}'.replace('.', ',')
+
 doc = f'''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Артём Мазурин — ИИ-видео и креативы</title>
 <meta name="description" content="ИИ-ролики, генерация персонажей, статика и инфлюенс-маркетинг под ключ.">
 <meta property="og:title" content="Артём Мазурин — ИИ-видео и креативы"><meta property="og:image" content="img/c-efi2-sheet.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5"></head><body>
-<header class="hero"><div class="wrap">
+<link rel="stylesheet" href="style.css?v=6"></head><body>
+<header class="hero"><div class="wrap hgrid">
+<div class="htext">
 <p class="kicker">Портфолио · 2025–2026</p>
-<h1>Делаю рекламу<br>с&nbsp;<span>ИИ</span>: ролики, персонажи, статику</h1>
+<h1>Делаю рекламу<br>с&nbsp;<span>ИИ</span>: ролики, персонажей, статику</h1>
 <p class="lead">Артём Мазурин. Сценарий, генерация героев и сцен, анимация, голос, монтаж. И блогеры под ключ: от первого сообщения до опубликованного рилса.</p>
-<ul class="stats"><li><b>40+</b>ИИ-роликов, включая локализации</li><li><b>от $0,7</b>генерация одного ролика</li><li><b>{fmt(round(VIEWS / 1000))}&nbsp;тыс.</b>просмотров у рилсов блогеров</li><li><b>€{str(round(CPM,1)).replace('.',',')}</b>за 1000 просмотров у блогеров</li></ul>
+<div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="mailto:Artemeyone@icloud.com">Artemeyone@icloud.com</a></div>
+</div>
+<div class="reel">{reel}</div>
+<ul class="stats"><li><b>40+</b>ИИ-роликов, включая локализации</li><li><b>2,3%</b>CTR моих креативов в Meta, рынок около 1%</li><li><b>{mln}&nbsp;млн</b>просмотров у рилсов блогеров</li><li><b>от $0,5</b>генерация одного ролика</li></ul>
 <nav><a href="#best">Результаты</a><a href="#lag">AWIO</a><a href="#efaga">Efaga</a><a href="#chars">Персонажи</a><a href="#static">Статика</a><a href="#influence">Блогеры</a><a class="lang" href="en.html">EN</a></nav>
 </div></header>
 <main class="wrap">
@@ -195,11 +206,14 @@ doc = f'''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name=
 {more('Ещё баннеры, нативные форматы и App Store', f'<div class="sgrid">{imgs(STATIC_MORE, "Рекламный баннер")}</div><h3>Нативные форматы</h3><div class="sgrid">{imgs(NATIVE, "Нативный баннер")}</div><h3>Страница в App Store</h3><div class="sgrid store">{imgs(STORE, "Скриншот App Store")}</div>')}</section>
 
 <section id="influence"><h2>Блогеры под ключ</h2><p class="sub">Рилсы для EdTech-приложений по медицинскому и авиационному английскому. Весь цикл на мне: поиск и отбор авторов, первый контакт и вся переписка, переговоры о цене и правах, идея ролика под аудиторию блогера, план и бриф, сценарий, ревью черновиков, правки и монтаж, публикация в коллаборации, оплата и аналитика.</p>
-<ul class="stats small"><li><b>{len(ALL)}</b>опубликованных рилсов</li><li><b>8</b>языков</li><li><b>€{fmt(SPEND)}</b>бюджет</li><li><b>{fmt(round(VIEWS / 1000))}&nbsp;тыс.</b>просмотров</li></ul>
+<ul class="stats small"><li><b>{len(ALL)}</b>опубликованных рилсов</li><li><b>8</b>языков</li><li><b>€{fmt(SPEND)}</b>бюджет</li><li><b>{mln}&nbsp;млн</b>просмотров</li></ul>
 <div class="iggrid">{ig_top}</div>
 {more('Ещё интеграции', f'<div class="iggrid">{ig_more}</div><ul class="rest">{rest}</ul>')}</section>
 </main>
-<footer class="wrap"><p>Артём Мазурин</p></footer>
+<footer class="wrap"><h2>Есть задача?</h2><p class="sub">Напишите, обсудим: ролики, статика, персонажи или запуск блогеров.</p>
+<div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="mailto:Artemeyone@icloud.com">Artemeyone@icloud.com</a></div>
+<p class="copy">Артём Мазурин · 2026</p></footer>
+<a class="fab" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Написать</a>
 <dialog id="player"><button class="close" aria-label="Закрыть">✕</button><video controls playsinline></video></dialog>
 <script>
 const d=document.getElementById('player'),v=d.querySelector('video');
