@@ -73,6 +73,23 @@ CHAR_MORE = [
     ('c-stickers', '99 наклеек еды для интерфейса, ≈ $0,1 за штуку', 'wide', ''),
 ]
 
+AUTO = [  # (название, что делает, стек, статус)
+    ('Загрузка рекламы в Meta', 'Байер выбирает ролик в Google Drive и группу объявлений, инструмент сам создаёт объявление на паузе: копирует тексты и настройки шаблона, перекодирует неподходящее видео. Раньше это было «скачать, залить в Ads Manager, перепечатать тексты».', 'Meta Marketing API · Google Drive API · Firebase', 'каждый день у команды закупки'),
+    ('Мастерская: конвейер ИИ-блогеров', 'Продюсер кидает ссылку на чужой вирусный ролик. Claude разбирает его и пишет ТЗ: сценарий под приложение и аватара, озвучку с тегами ElevenLabs, лимит 40 секунд под рекламу. Дальше задача идёт по этапам: озвучка, монтаж, готово.', 'Claude API · Apify · Firebase', 'в работе у продюсеров'),
+    ('ИИ-проверка учебных карточек', 'Пользователи жалуются на ошибки в карточках. ИИ группирует жалобы, предлагает правку с обоснованием, человек одобряет, правка уходит в базу и переозвучивается. Около 1 400 карточек по 3 800 жалобам за ≈ $40, ни одной вредной правки.', 'OpenAI API · Firestore · TTS', 'три приложения обработаны'),
+    ('ИИгорь: агент поддержки', 'Читает обращения в поддержку, собирает данные пользователя из всех систем (аккаунт, оплаты, подписка) и готовит ответ по базе знаний. Оператор проверяет и отправляет.', 'Claude · Gmail API · Paddle API', 'в работе у поддержки'),
+    ('Локализация роликов CapCut', 'Дизайнер собирает ролик один раз. Приложение копирует проект CapCut на 20–40 языков, переводит титры с сохранением стилей и подгоняет шрифт, чтобы строки не рвались.', 'Electron · OpenAI API', 'у дизайнеров'),
+    ('Поиск блогеров и CRM', 'Apify выгружает профили по хэштегам и нишам, фильтр отсеивает агрегаторы и ИИ-каналы. CRM в Google Таблице сама считает траты, стоимость просмотров и конверсию каждой партии поиска. 300+ первых касаний, 45 сделок.', 'Apify · Google Sheets API · Python', 'веду сам'),
+]
+AUTO_MORE = [
+    ('Плагины Figma для локализации', 'Перевод баннеров и скриншотов App Store на 40+ языков прямо в Figma, с подгонкой длины текста под макет.', 'Figma Plugin API · OpenAI API', 'у дизайнеров'),
+    ('SEO-статьи на конвейере', 'Одна команда: тема из очереди, факты из первоисточников, черновик, проверка отдельным агентом-редактором, вёрстка, pull request. Без шаблонного спама: в каждой статье примеры из приложения.', 'Claude Code · агенты · Google Search Console', 'с ноября 2026'),
+    ('Corkboard: отчёты по ссылке', 'Внутренний хостинг HTML-страниц. Claude публикует отчёт или план одной командой, коллеги открывают по ссылке под рабочим аккаунтом.', 'Firebase · Google Sign-In', 'в работе у команды'),
+    ('Мониторинг релизов', 'GitHub Actions следят за выходом новых версий в App Store, ИИ пишет понятный changelog из коммитов и отправляет в Telegram.', 'GitHub Actions · OpenAI API · Telegram', 'работает по расписанию'),
+    ('Kerdo: своя ИИ-студия рекламы', 'Генерация рекламных видео и картинок на Veo, Kling, Runway, Seedance через один шлюз: все форматы площадок, кредиты, оплата, API для разработчиков.', 'React · Firebase · fal.ai', 'свой продукт, готовлю запуск'),
+]
+
+
 STATIC_TOP = ['s-goal', 's-duel', 's-plate', 's-onetap', 's-ban', 's-guess']
 STATIC_MORE = ['s-split', 's-duo', 's-chat', 's-car1', 's-car2', 's-car3']
 NATIVE = ['n-goal', 'n-guess', 'n-notes', 'n-pov', 'n-split', 'n-wieiad']
@@ -164,22 +181,29 @@ reel = ''.join(
     for i, t in REEL)
 mln = f'{VIEWS / 1e6:.1f}'.replace('.', ',')
 
+def acard(t, d, st, status):
+    return f'<li><b>{e(t)}</b><span>{e(d)}</span><em>{e(st)}</em><i>{e(status)}</i></li>'
+
+
+auto = ''.join(acard(*x) for x in AUTO)
+auto_more = ''.join(acard(*x) for x in AUTO_MORE)
+
 doc = f'''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Артём Мазурин — ИИ-видео и креативы</title>
 <meta name="description" content="ИИ-ролики, генерация персонажей, статика и инфлюенс-маркетинг под ключ.">
 <meta property="og:title" content="Артём Мазурин — ИИ-видео и креативы"><meta property="og:image" content="img/c-efi2-sheet.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6"></head><body>
+<link rel="stylesheet" href="style.css?v=7"></head><body>
 <header class="hero"><div class="wrap hgrid">
 <div class="htext">
 <p class="kicker">Портфолио · 2025–2026</p>
 <h1>Делаю рекламу<br>с&nbsp;<span>ИИ</span>: ролики, персонажей, статику</h1>
-<p class="lead">Артём Мазурин. Сценарий, генерация героев и сцен, анимация, голос, монтаж. И блогеры под ключ: от первого сообщения до опубликованного рилса.</p>
+<p class="lead">Артём Мазурин. Сценарий, генерация героев и сцен, анимация, голос, монтаж. Автоматизирую маркетинг и контент с ИИ. И блогеры под ключ: от первого сообщения до опубликованного рилса.</p>
 <div class="cta"><a class="btn" href="https://t.me/Artemeyone" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="mailto:Artemeyone@icloud.com">Artemeyone@icloud.com</a></div>
 </div>
 <div class="reel">{reel}</div>
-<ul class="stats"><li><b>40+</b>ИИ-роликов, включая локализации</li><li><b>2,3%</b>CTR моих креативов в Meta, рынок около 1%</li><li><b>{mln}&nbsp;млн</b>просмотров у рилсов блогеров</li><li><b>от $0,5</b>генерация одного ролика</li></ul>
-<nav><a href="#best">Результаты</a><a href="#lag">AWIO</a><a href="#efaga">Efaga</a><a href="#chars">Персонажи</a><a href="#static">Статика</a><a href="#influence">Блогеры</a><a class="lang" href="en.html">EN</a></nav>
+<ul class="stats"><li><b>40+</b>ИИ-роликов, включая локализации</li><li><b>2,3%</b>CTR моих креативов в Meta, рынок около 1%</li><li><b>{mln}&nbsp;млн</b>просмотров у рилсов блогеров</li><li><b>от $0,5</b>генерация одного ролика</li><li><b>{len(AUTO) + len(AUTO_MORE)}</b>автоматизаций и ИИ-инструментов</li></ul>
+<nav><a href="#best">Результаты</a><a href="#lag">AWIO</a><a href="#efaga">Efaga</a><a href="#auto">Автоматизации</a><a href="#chars">Персонажи</a><a href="#static">Статика</a><a href="#influence">Блогеры</a><a class="lang" href="en.html">EN</a></nav>
 </div></header>
 <main class="wrap">
 <section id="best"><h2>Что лучше всего отработало в рекламе</h2><p class="sub">Креативы с лучшими цифрами в Meta Ads: Facebook и Instagram, iOS, США, Канада и Великобритания, оптимизация на установки.</p>
@@ -197,6 +221,10 @@ doc = f'''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name=
 <section id="efaga"><h2>Efaga · реклама счётчика калорий</h2><p class="sub">Платная реклама для Meta Ads и органика для Instagram. Полный цикл: сценарий, генерация кадров, анимация, голос, синхрон губ, монтаж. Под каждым роликом — сколько стоила генерация.</p>
 <div class="vgrid">{efaga_top}</div>
 {more(f'Ещё {len(EFAGA)} роликов', f'<div class="vgrid">{efaga}</div>')}</section>
+
+<section id="auto"><h2>Автоматизации</h2><p class="sub">Инструменты, которые я сделал для маркетинга, контента и поддержки. Каждый заменил ручную работу, которую раньше делали люди. От идеи до продакшена делаю сам: интервью с командой, код, запуск и поддержка.</p>
+<ul class="auto">{auto}</ul>
+{more(f'Ещё {len(AUTO_MORE)} инструментов', f'<ul class="auto">{auto_more}</ul>')}</section>
 
 <section id="chars"><h2>Генерация персонажей</h2><p class="sub">Главное в ИИ-видео — чтобы герой оставался одним человеком во всех кадрах. Сначала лист персонажа, потом от него каждая сцена.</p>
 <div class="cgrid">{chars}</div>{more('Раскадровки и наклейки', f'<div class="cgrid">{chars_more}</div>')}</section>

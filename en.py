@@ -10,8 +10,8 @@ T = {
     'ИИ-ролики, генерация персонажей, статика и инфлюенс-маркетинг под ключ.': 'AI ad videos, character generation, static ads and end-to-end influencer marketing.',
     'Портфолио': 'Portfolio',
     'Делаю рекламу<br>с&nbsp;<span>ИИ</span>: ролики, персонажей, статику': 'I make ads<br>with&nbsp;<span>AI</span>: videos, characters, statics',
-    'Артём Мазурин. Сценарий, генерация героев и сцен, анимация, голос, монтаж. И блогеры под ключ: от первого сообщения до опубликованного рилса.':
-        'Artem Mazurin. Script, characters and scenes, animation, voice, editing. Plus creator partnerships end to end: from the first message to the published reel.',
+    'Артём Мазурин. Сценарий, генерация героев и сцен, анимация, голос, монтаж.': 'Artem Mazurin. Script, characters and scenes, animation, voice, editing.',
+    'И блогеры под ключ: от первого сообщения до опубликованного рилса.': 'Plus creator partnerships end to end: from the first message to the published reel.',
     'ИИ-роликов, включая локализации': 'AI videos, including localized versions',
     'от $0,7': 'from $0.7',
     'генерация одного ролика': 'to generate one video',
@@ -111,6 +111,55 @@ T = {
     'Органика на реальной еде.': 'Organic, shot on real food.',
     'Рецепт пиццы': 'Pizza recipe', 'Органика с закадровым голосом.': 'Organic with voice-over.',
     'Короткая органика.': 'Short organic.', 'Угадайка с отсчётом.': 'A guessing game with a countdown.',
+    # автоматизации
+    '>Автоматизации<': '>Automation<', 'Автоматизации': 'Automation',
+    'Автоматизирую маркетинг и контент с ИИ.': 'I automate marketing and content with AI.',
+    'автоматизаций и ИИ-инструментов': 'automations and AI tools',
+    'Инструменты, которые я сделал для маркетинга, контента и поддержки. Каждый заменил ручную работу, которую раньше делали люди. От идеи до продакшена делаю сам: интервью с командой, код, запуск и поддержка.':
+        'Tools I built for marketing, content and support. Each one replaced manual work people used to do. I take them from idea to production myself: team interviews, code, launch and maintenance.',
+    'Загрузка рекламы в Meta': 'Meta ad uploader',
+    'Байер выбирает ролик в Google Drive и группу объявлений, инструмент сам создаёт объявление на паузе: копирует тексты и настройки шаблона, перекодирует неподходящее видео. Раньше это было «скачать, залить в Ads Manager, перепечатать тексты».':
+        'A media buyer picks a video in Google Drive and an ad set; the tool creates a paused ad on its own, copying the template’s copy and settings and transcoding incompatible video. It replaced “download, upload to Ads Manager, retype the copy”.',
+    'каждый день у команды закупки': 'used daily by the UA team',
+    'Мастерская: конвейер ИИ-блогеров': 'Atelier: an AI-creator pipeline',
+    'Продюсер кидает ссылку на чужой вирусный ролик. Claude разбирает его и пишет ТЗ: сценарий под приложение и аватара, озвучку с тегами ElevenLabs, лимит 40 секунд под рекламу. Дальше задача идёт по этапам: озвучка, монтаж, готово.':
+        'A producer drops a link to someone else’s viral video. Claude breaks it down and writes the brief: a script for our app and avatar, a voice-over with ElevenLabs tags, a 40-second cap for ads. The task then moves through stages: voice, edit, done.',
+    'в работе у продюсеров': 'used by the producers',
+    'ИИ-проверка учебных карточек': 'AI review of learning cards',
+    'Пользователи жалуются на ошибки в карточках. ИИ группирует жалобы, предлагает правку с обоснованием, человек одобряет, правка уходит в базу и переозвучивается. Около 1 400 карточек по 3 800 жалобам за ≈ $40, ни одной вредной правки.':
+        'Users report mistakes in learning cards. AI groups the reports, proposes a fix with reasoning, a human approves it, and the fix goes into the database with fresh audio. About 1,400 cards from 3,800 reports for ≈ $40, with zero harmful edits.',
+    'три приложения обработаны': 'done for three apps',
+    'ИИгорь: агент поддержки': 'AI support agent',
+    'Читает обращения в поддержку, собирает данные пользователя из всех систем (аккаунт, оплаты, подписка) и готовит ответ по базе знаний. Оператор проверяет и отправляет.':
+        'Reads support requests, pulls the user’s data from every system (account, payments, subscription) and drafts a reply from the knowledge base. An operator checks it and sends.',
+    'в работе у поддержки': 'used by the support team',
+    'Локализация роликов CapCut': 'CapCut video localizer',
+    'Дизайнер собирает ролик один раз. Приложение копирует проект CapCut на 20–40 языков, переводит титры с сохранением стилей и подгоняет шрифт, чтобы строки не рвались.':
+        'A designer builds a video once. The app copies the CapCut project into 20–40 languages, translates captions while keeping their styles, and fits the font so lines don’t break.',
+    'у дизайнеров': 'used by the designers',
+    'Поиск блогеров и CRM': 'Creator search and CRM',
+    'Apify выгружает профили по хэштегам и нишам, фильтр отсеивает агрегаторы и ИИ-каналы. CRM в Google Таблице сама считает траты, стоимость просмотров и конверсию каждой партии поиска. 300+ первых касаний, 45 сделок.':
+        'Apify pulls profiles by hashtag and niche; a filter drops aggregators and AI channels. A Google Sheets CRM tracks spend, cost per view and the conversion of every search batch on its own. 300+ first contacts, 45 deals.',
+    'веду сам': 'run by me',
+    'Плагины Figma для локализации': 'Figma localization plugins',
+    'Перевод баннеров и скриншотов App Store на 40+ языков прямо в Figma, с подгонкой длины текста под макет.':
+        'Translates banners and App Store screenshots into 40+ languages right inside Figma, fitting text length to the layout.',
+    'SEO-статьи на конвейере': 'SEO article pipeline',
+    'Одна команда: тема из очереди, факты из первоисточников, черновик, проверка отдельным агентом-редактором, вёрстка, pull request. Без шаблонного спама: в каждой статье примеры из приложения.':
+        'One command: topic from the queue, facts from primary sources, draft, review by a separate editor agent, layout, pull request. No templated spam: every article has real examples from the app.',
+    'агенты': 'agents', 'с ноября 2026': 'since November 2026',
+    'Corkboard: отчёты по ссылке': 'Corkboard: reports as links',
+    'Внутренний хостинг HTML-страниц. Claude публикует отчёт или план одной командой, коллеги открывают по ссылке под рабочим аккаунтом.':
+        'Internal hosting for HTML pages. Claude publishes a report or plan with one command; colleagues open it by link with their work account.',
+    'в работе у команды': 'used by the team',
+    'Мониторинг релизов': 'Release monitoring',
+    'GitHub Actions следят за выходом новых версий в App Store, ИИ пишет понятный changelog из коммитов и отправляет в Telegram.':
+        'GitHub Actions watch for new App Store versions; AI writes a readable changelog from the commits and posts it to Telegram.',
+    'работает по расписанию': 'runs on a schedule',
+    'Kerdo: своя ИИ-студия рекламы': 'Kerdo: my own AI ad studio',
+    'Генерация рекламных видео и картинок на Veo, Kling, Runway, Seedance через один шлюз: все форматы площадок, кредиты, оплата, API для разработчиков.':
+        'Generates ad videos and images on Veo, Kling, Runway and Seedance through one gateway: every platform format, credits, payments, a developer API.',
+    'свой продукт, готовлю запуск': 'my own product, launch in progress',
     # персонажи
     'Генерация персонажей': 'Character generation',
     'Главное в ИИ-видео — чтобы герой оставался одним человеком во всех кадрах. Сначала лист персонажа, потом от него каждая сцена.':
@@ -152,6 +201,7 @@ def to_en(ru):
         s = s.replace(k, T[k])
     s = s.replace('«', '“').replace('»', '”')
     s = re.sub(r'Ещё (\d+) роликов', r'\1 more videos', s)
+    s = re.sub(r'Ещё (\d+) инструментов', r'\1 more tools', s)
     s = re.sub(r'(\d),(\d{1,2})(?!\d)', r'\1.\2', s)           # 2,3% → 2.3%
     s = re.sub(r'(\d)[ \u00a0\u202f](\d{3})(?!\d)', r'\1,\2', s)  # 223 254 → 223,254
     s = re.sub(r'(\d),(\d\d)\dK<', r'\1.\2M<', s)                     # 1,170K → 1.17M
